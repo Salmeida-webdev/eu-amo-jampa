@@ -3,7 +3,7 @@ import type { Config, Context } from "@netlify/edge-functions";
 function cspFor(): string {
   return [
     "default-src 'self'",
-    "script-src 'self'",
+    "script-src 'sha256-mrSQJ5WUcqNT4swX+sLc17X9AdqC85iZESclgvJJsVM=' 'sha256-KwTQPLfVIoTVSmF3Du18l0m9GI4R+HxP/0BV5nHoQdc='",
     "script-src-attr 'none'",
     "style-src 'self' 'unsafe-inline'",
     "img-src 'self' data: blob: https:",
