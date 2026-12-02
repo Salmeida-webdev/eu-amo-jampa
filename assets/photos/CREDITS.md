@@ -19,4 +19,4 @@ As 14 fotografias são registros reais, sem reconstrução generativa. Os cartõ
 | `convento-do-carmo-fachada.jpg` | Ruy Carvalho | CC BY-SA 4.0 | [Igreja da Ordem Terceira do Carmo (2RC 3250)](https://commons.wikimedia.org/wiki/File:Igreja_da_Ordem_Terceira_do_Carmo_(2RC_3250).jpg) |
 | `busto-tamandare.jpg` | Ajmcbarreto | CC BY-SA 4.0 | [Busto de Tamandaré — Tambaú](https://commons.wikimedia.org/wiki/File:Busto_de_Tamandar%C3%A9_-_3.jpg) |
 
-As imagens foram obtidas em resolução de exibição de até 1280 px (quando disponível), incluídas em `assets/photos` e validadas como JPEG. Consulte cada página de origem para os termos completos. Para obras CC BY ou CC BY-SA, mantenha a atribuição e observe as condições da licença ao redistribuir.
+As versões locais foram dimensionadas para até 1600 px e otimizadas em JPEG, sem alterar o conteúdo fotográfico. Consulte cada página de origem para os termos completos. Para obras CC BY ou CC BY-SA, mantenha a atribuição; as versões adaptadas das obras CC BY-SA seguem a mesma licença.
